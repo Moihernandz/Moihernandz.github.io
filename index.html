@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Portafolio de Jesús Moisés Zacarías, estudiante de Ingeniería Mecatrónica en el Tec de Monterrey: celdas robóticas, gemelos digitales, drones autónomos y automatización industrial.">
+<meta name="author" content="Jesús Moisés Zacarías Hernández">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23111'/%3E%3Ctext x='32' y='44' font-family='Arial,sans-serif' font-weight='700' font-size='30' fill='%23fff' text-anchor='middle'%3EJZ%3C/text%3E%3Ccircle cx='52' cy='42' r='5' fill='%23ff6b1a'/%3E%3C/svg%3E">
+<title>Jesús Zacarías · Portafolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#0a0a0b;--bg2:#111113;--card:#161618;--line:#26262a;--ink:#f4f4f5;--mute:#9b9ba3;--acc:#ff6b1a;--acc2:#ff8f4d}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:Outfit,Inter,sans-serif;line-height:1.05;margin:0;letter-spacing:-.01em}
+a{color:inherit}img,video{max-width:100%;display:block}
+.band{padding-block:clamp(56px,8vw,120px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1180px;margin-inline:auto}
+.kick{color:var(--acc);font-weight:600;font-size:14px;margin-bottom:10px}
+.h2{font-size:clamp(36px,5.5vw,60px);font-weight:700}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:fixed;top:14px;left:50%;transform:translateX(-50%);z-index:20;width:min(1180px,calc(100% - 24px));display:flex;align-items:center;gap:6px;padding:8px 10px 8px 22px;border:1px solid var(--line);border-radius:99px;background:rgba(17,17,19,.72);backdrop-filter:blur(14px)}
+.nav b{font-family:Outfit,sans-serif;font-size:19px;font-weight:800;margin-right:auto}
+.nav b i{font-style:normal;color:var(--acc)}
+.nav a{white-space:nowrap;text-decoration:none;color:var(--mute);font-size:15px;font-weight:500;padding:10px 14px;border-radius:99px;min-height:44px;display:inline-flex;align-items:center}
+.nav a:hover,.nav a.on{color:var(--ink);background:#ffffff10}
+.nav a:focus-visible,.lang:focus-visible{outline:2px solid var(--acc)}
+.lang{margin-left:6px;min-width:52px;min-height:44px;border-radius:99px;border:1px solid var(--line);background:var(--acc);color:#0a0a0b;font:700 14px Outfit,sans-serif;cursor:pointer}
+.lang:hover{background:var(--acc2)}
+@media(max-width:720px){.nav .opt{display:none}.nav a{padding:10px 8px;font-size:14px}.nav{padding-left:16px}}
+</style>
+<nav class="nav" aria-label="Secciones"><b id="brand">Portafolio<i>.</i></b><a href="#inicio" class="opt">Inicio</a><a href="#sobre">Sobre mí</a><a href="#proyectos">Proyectos</a><a href="#habilidades" class="opt">Habilidades</a><a href="#contacto">Contacto</a><button class="lang" id="lang" type="button" aria-label="Switch to English">EN</button></nav>
+
+<style>
+.hero{min-height:100svh;display:flex;align-items:center;padding-top:110px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;width:720px;height:720px;right:-160px;top:40px;background:radial-gradient(circle,rgba(255,107,26,.22),transparent 62%);pointer-events:none}
+.hg{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(32px,5vw,72px);align-items:center;position:relative}
+.hero h1{font-size:clamp(40px,5.4vw,72px);font-weight:800}
+.hero h1 span{color:var(--mute)}
+.type{font-family:Outfit,sans-serif;font-size:clamp(22px,3vw,32px);font-weight:700;margin:16px 0 20px;min-height:1.3em}
+.type i{display:inline-block;width:3px;height:1em;background:var(--acc);vertical-align:-3px;margin-left:4px;animation:bl 1s steps(1) infinite}
+@keyframes bl{50%{opacity:0}}
+.hero p{color:var(--mute);max-width:33em;margin:0 0 30px;font-size:17px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:50px;padding:0 18px;border-radius:12px;font-weight:600;text-decoration:none;border:1px solid var(--line);background:var(--card);transition:transform .2s,background .2s}
+.btn.main{background:var(--ink);color:#0a0a0b;border-color:var(--ink)}
+.btn:hover{transform:translateY(-2px)}
+.btn:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.soc{margin-top:34px;display:flex;align-items:center;gap:10px}
+.soc small{color:var(--mute);font-weight:600;margin-right:6px}
+.soc a{width:44px;height:44px;border:1px solid var(--line);border-radius:12px;display:grid;place-items:center;background:var(--card)}
+.soc a:hover{border-color:var(--acc)}
+.soc svg{width:19px;height:19px;fill:var(--ink)}
+.ph{position:relative;justify-self:center;width:min(100%,420px);aspect-ratio:1}
+.ph .ring{position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 200deg,var(--acc),transparent 35%,transparent 65%,var(--acc));padding:3px;animation:spin 14s linear infinite}
+@keyframes spin{to{transform:rotate(1turn)}}
+.ph img{position:absolute;inset:10px;width:calc(100% - 20px);height:calc(100% - 20px);border-radius:50%;object-fit:cover;border:6px solid var(--bg)}
+@media(max-width:860px){.hg{grid-template-columns:minmax(0,1fr)}.ph{order:-1;width:min(78vw,320px)}.hero{min-height:auto}}
+</style>
+<header class="hero band" id="inicio"><div class="wrap hg">
+<div>
+<h1><span>Hola, soy</span><br>Jesús Moisés Zacarías</h1>
+<div class="type" aria-live="polite"><span id="tw">Ingeniero Mecatrónico</span><i aria-hidden="true"></i></div>
+<p>Estudiante de Ingeniería Mecatrónica en el Tec de Monterrey. Diseño celdas robóticas seguras, eficientes y rentables: desde el layout conforme a norma hasta la simulación y el análisis financiero.</p>
+<div class="btns"><a class="btn main" href="#proyectos">Ver proyectos →</a><a class="btn" id="cv1" href="https://drive.google.com/file/d/1TkJRg_Gouf3YhJxuMZ3k_m6qOsmX6elK/view?usp=sharing">Descargar CV ↓</a><a class="btn" id="cv2" href="https://drive.google.com/file/d/11-Bq0iI3I-bpIOIvC0SM9P0-XbBJE4ME/view?usp=sharing" lang="en">CV in English ↓</a></div>
+<div class="soc"><small>Conecta</small>
+<a href="https://www.linkedin.com/in/jmz26543/" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05C20.6 8.65 21 11.2 21 14.5V21h-4v-5.8c0-1.4 0-3.2-1.95-3.2s-2.25 1.52-2.25 3.1V21H9z"/></svg></a>
+<a href="mailto:jesus.zacarias50hdez@gmail.com" aria-label="Correo"><svg viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4 7.4V17h16V7.4z"/></svg></a>
+</div>
+</div>
+<div class="ph"><div class="ring"></div><img src="img/foto.jpg" alt="Foto de Jesús Moisés Zacarías Hernández">
+</div>
+</div></header>
+
+<style>
+.mq{border-block:1px solid var(--line);overflow:hidden;padding:18px 0;background:var(--bg2)}
+.mq div{display:flex;width:max-content;animation:mq 38s linear infinite}
+.mq span{font-family:Outfit,sans-serif;font-size:clamp(34px,5vw,64px);font-weight:800;white-space:nowrap;padding-right:40px;color:transparent;-webkit-text-stroke:1.2px #3a3a40}
+.mq span b{color:var(--acc);-webkit-text-stroke:0;margin:0 22px}
+@keyframes mq{to{transform:translateX(-50%)}}
+</style>
+<div class="mq" aria-hidden="true"><div id="mq"></div></div>
+
+<style>
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);margin-top:40px}
+.about h3{font-size:22px;margin-bottom:10px}
+.about p{color:var(--mute);margin:0 0 20px}
+.about .lead{color:var(--ink);font-size:clamp(18px,1.6vw,20px);font-weight:500}
+.pd{align-self:start;border:1px solid var(--line);border-radius:20px;background:var(--card);padding:clamp(22px,3vw,34px)}
+.pd h3{margin-bottom:20px}
+.pd dl{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px 24px;margin:0}
+.pd dt{color:var(--mute);font-size:13px;font-weight:600}
+.pd dd{margin:2px 0 0;font-weight:600}
+@media(max-width:820px){.about{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="sobre"><div class="wrap">
+<div class="kick">Sobre mí</div>
+<h2 class="h2">Ingeniería que funciona<br>en la planta y en los números.</h2>
+<div class="about">
+<div>
+<h3>Quién soy</h3>
+<p>Estudio Ingeniería Mecatrónica en el Tecnológico de Monterrey y concluí el minor en Autonomía de Vehículos Aéreos no Tripulados, que incluyó una estancia internacional en Quanser (Markham, Canadá). He trabajado en tres proyectos con empresas socias formadoras del Tec, diseñando celdas robóticas, gemelos digitales y prototipos para maquinaria pesada.</p>
+<h3>Mi enfoque</h3>
+<p>Una celda no está lista cuando el robot se mueve en la simulación: está lista cuando además es segura para quien trabaja junto a ella y tiene sentido para el negocio. Por eso combino diseño CAD, normativa de seguridad, simulación y evaluación financiera.</p>
+</div>
+<div class="pd"><h3>Datos</h3><dl>
+<div><dt>Nombre</dt><dd>Jesús Moisés Zacarías Hernández</dd></div>
+<div><dt>Ubicación</dt><dd>Monterrey, Nuevo León</dd></div>
+<div><dt>Carrera</dt><dd>Ingeniería Mecatrónica</dd></div>
+<div><dt>Promedio</dt><dd>90 / 100</dd></div>
+<div><dt>Graduación</dt><dd>Junio 2027 (esperada)</dd></div>
+<div><dt>Idiomas</dt><dd>Español, inglés intermedio</dd></div>
+<div style="grid-column:1/-1"><dt>Busco</dt><dd>Prácticas profesionales desde enero 2027 · medio tiempo, 20–30 h/semana</dd></div>
+</dl></div>
+</div>
+</div></section>
+
+<style>
+.tl{margin-top:44px;border-left:1px solid var(--line);margin-left:6px}
+.ti{display:grid;grid-template-columns:170px minmax(0,1fr);gap:8px 28px;padding:0 0 38px 28px;position:relative}
+.ti::before{content:"";position:absolute;left:-6px;top:6px;width:11px;height:11px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 5px rgba(255,107,26,.15)}
+.ti time{color:var(--mute);font-size:14px;font-weight:600;padding-top:2px}
+.ti h3{font-size:23px}
+.ti .org{color:var(--acc2);font-size:14px;font-weight:600;margin:4px 0 8px}
+.ti p{color:var(--mute);margin:0 0 12px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
+.tags li{font-size:13px;font-weight:600;border:1px solid var(--line);background:var(--card);border-radius:8px;padding:4px 10px}
+@media(max-width:640px){.ti{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="trayectoria" style="background:var(--bg2)"><div class="wrap">
+<div class="kick">Trayectoria</div>
+<h2 class="h2">Proyectos y experiencia</h2>
+<div class="tl" id="tl"></div>
+</div></section>
+
+<style>
+.pg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:44px}
+@media(min-width:761px){.pc:first-child{grid-column:1/-1;flex-direction:row}.pc:first-child .pv{flex:0 0 58%;aspect-ratio:auto;min-height:340px}.pc:first-child .pb{padding:30px 32px;justify-content:center}.pc:first-child .pb p{flex:0}}
+.pc{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,border-color .25s;text-align:left;color:inherit;font:inherit;padding:0;cursor:pointer}
+.pc:hover{transform:translateY(-4px);border-color:#ff6b1a80}
+.pc:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.pv{aspect-ratio:16/10;background:#e9eaed;position:relative;overflow:hidden}
+.pv img,.pv video{width:100%;height:100%;object-fit:cover}
+.pv .n{position:absolute;right:12px;bottom:12px;background:rgba(10,10,11,.85);color:#fff;font-family:Outfit,sans-serif;font-weight:700;font-size:13px;padding:4px 9px;border-radius:8px}
+.pb{padding:20px 22px 24px;display:flex;flex-direction:column;gap:10px;flex:1}
+.pb h3{font-size:23px}
+.pb .org{color:var(--acc2);font-size:14px;font-weight:600}
+.pb p{color:var(--mute);margin:0;flex:1}
+.pb .more{font-weight:600;color:var(--ink)}
+.chart{display:flex;flex-direction:column;justify-content:center;gap:16px;padding:22px 26px;background:linear-gradient(160deg,#1d1d20,#121214)}
+.chart b{display:flex;justify-content:space-between;font-size:13px;color:#c9c9cf;font-weight:600;margin-bottom:6px}
+.chart div div{height:30px;border-radius:7px;background:#2a2a2f;overflow:hidden}
+.chart i{display:block;height:100%;border-radius:7px;background:#5d5d66}
+.chart .up i{background:var(--acc)}
+.chart strong{font-family:Outfit,sans-serif;font-size:40px;color:var(--acc);line-height:1}
+</style>
+<section class="band" id="proyectos"><div class="wrap">
+<div class="kick">Portafolio</div>
+<h2 class="h2">Proyectos destacados</h2>
+<div class="pg" id="pg"></div>
+</div></section>
+
+<style>
+dialog{width:min(980px,calc(100% - 24px));max-height:calc(100svh - 32px);border:1px solid var(--line);border-radius:22px;background:var(--bg2);color:var(--ink);padding:0}
+dialog::backdrop{background:rgba(0,0,0,.72);backdrop-filter:blur(4px)}
+.dh{position:sticky;top:0;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 18px 14px 26px;background:rgba(17,17,19,.95);border-bottom:1px solid var(--line);z-index:2}
+.dh span{color:var(--acc2);font-weight:600;font-size:14px}
+.x{width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:22px;cursor:pointer}
+.db{padding:26px clamp(18px,3vw,34px) 34px}
+.db h2{font-size:clamp(30px,4vw,42px);margin-bottom:6px}
+.db .role{color:var(--mute);margin-bottom:24px}
+.db h4{font-size:19px;margin:26px 0 10px}
+.db p{color:#c9c9cf;margin:0}
+.db ul{margin:0;padding-left:20px;color:#c9c9cf}.db li{margin-bottom:8px}
+.k{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:24px}
+.k div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.k strong{display:block;font-family:Outfit,sans-serif;font-size:30px;color:var(--acc);line-height:1.1}
+.k small{color:var(--mute);font-size:13px}
+.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:26px}
+.gal figure{margin:0}.gal video{width:100%}.gal .m{border-radius:12px;overflow:hidden;background:#fff;border:1px solid var(--line)}
+.gal figcaption{color:var(--mute);font-size:13px;margin-top:6px}
+.gal .wide{grid-column:1/-1}
+</style>
+<dialog id="dlg" aria-labelledby="dt"><div class="dh"><span id="dorg"></span><button class="x" id="dx" aria-label="Cerrar">×</button></div><div class="db" id="dbody"></div></dialog>
+
+<style>
+.sk{display:grid;gap:34px;margin-top:44px}
+.sr{display:grid;grid-template-columns:260px minmax(0,1fr);gap:20px 40px}
+.sr h3{font-size:22px}.sr p{color:var(--mute);margin:6px 0 0;font-size:15px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:12px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 12px;text-align:center;font-size:14px;font-weight:600;transition:border-color .2s,transform .2s}
+.tile:hover{border-color:var(--acc);transform:translateY(-2px)}
+.tile em{display:grid;place-items:center;width:44px;height:44px;margin:0 auto 10px;border-radius:12px;background:#ff6b1a1f;color:var(--acc);font-style:normal;font-family:Outfit,sans-serif;font-weight:800;font-size:15px}
+@media(max-width:760px){.sr{grid-template-columns:minmax(0,1fr)}.pg{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="habilidades" style="background:var(--bg2)"><div class="wrap">
+<div class="kick">Habilidades y herramientas</div>
+<h2 class="h2">Mi stack técnico</h2>
+<div class="sk" id="sk"></div>
+</div></section>
+
+<style>
+.ct{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px;margin-top:44px}
+.loc{border-radius:20px;border:1px solid var(--line);background:radial-gradient(circle at 70% 30%,rgba(255,107,26,.25),transparent 55%),var(--card);padding:30px;display:flex;flex-direction:column;justify-content:flex-end;min-height:280px}
+.loc h3{font-size:30px}.loc p{color:var(--mute);margin:8px 0 0}
+.cl{display:grid;gap:12px}
+.cl a,.cl div{display:flex;align-items:center;gap:16px;border:1px solid var(--line);background:var(--card);border-radius:16px;padding:16px 18px;text-decoration:none;min-height:64px}
+.cl a:hover{border-color:var(--acc)}
+.cl em{flex:none;width:42px;height:42px;border-radius:11px;background:#ff6b1a1f;color:var(--acc);display:grid;place-items:center;font-style:normal;font-weight:800;font-family:Outfit,sans-serif}
+.cl small{display:block;color:var(--mute);font-size:13px}.cl span{font-weight:600;overflow-wrap:anywhere}
+footer{border-top:1px solid var(--line);padding:26px max(5vw,16px);color:var(--mute);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:760px){.ct{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="contacto"><div class="wrap">
+<div class="kick">Contacto</div>
+<h2 class="h2">Hablemos</h2>
+<div class="ct">
+<div class="loc"><h3>Monterrey, Nuevo León</h3><p>Busco prácticas profesionales desde enero 2027 en automatización, robótica o gestión de proyectos, de preferencia en el sector automotriz o de maquinaria pesada.</p></div>
+<div class="cl">
+<a href="mailto:jesus.zacarias50hdez@gmail.com"><em>@</em><div style="all:unset"><small>Correo</small><span>jesus.zacarias50hdez@gmail.com</span></div></a>
+<a href="tel:+529935165608"><em>T</em><div style="all:unset"><small>Teléfono</small><span>+52 993 516 5608</span></div></a>
+<a href="https://drive.google.com/file/d/1TkJRg_Gouf3YhJxuMZ3k_m6qOsmX6elK/view?usp=sharing"><em>CV</em><div style="all:unset"><small>Currículum</small><span>Descargar CV (español)</span></div></a>
+<a href="https://drive.google.com/file/d/11-Bq0iI3I-bpIOIvC0SM9P0-XbBJE4ME/view?usp=sharing" lang="en"><em>CV</em><div style="all:unset"><small>Résumé</small><span>Download CV (English)</span></div></a>
+<a href="https://www.linkedin.com/in/jmz26543/"><em>in</em><div style="all:unset"><small>LinkedIn</small><span>linkedin.com/in/jmz26543</span></div></a>
+</div>
+</div>
+</div></section>
+<footer><div class="wrap"><span>© 2026 Jesús Moisés Zacarías Hernández</span><span>Ingeniería Mecatrónica · Tec de Monterrey</span></div></footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const CV={es:'https://drive.google.com/file/d/1TkJRg_Gouf3YhJxuMZ3k_m6qOsmX6elK/view?usp=sharing',en:'https://drive.google.com/file/d/11-Bq0iI3I-bpIOIvC0SM9P0-XbBJE4ME/view?usp=sharing'};
+
+// textos fijos: español (en el HTML) → inglés
+const EN={
+'Inicio':'Home','Sobre mí':'About','Proyectos':'Projects','Habilidades':'Skills','Contacto':'Contact',
+'<span>Hola, soy</span><br>Jesús Moisés Zacarías':'<span>Hi, I\'m</span><br>Jesús Moisés Zacarías',
+'Estudiante de Ingeniería Mecatrónica en el Tec de Monterrey. Diseño celdas robóticas seguras, eficientes y rentables: desde el layout conforme a norma hasta la simulación y el análisis financiero.':'Mechatronics Engineering student at Tecnológico de Monterrey. I design robotic cells that are safe, efficient and profitable: from a standards-compliant layout to simulation and financial analysis.',
+'Ver proyectos →':'View projects →','Conecta':'Connect',
+'Ingeniería que funciona<br>en la planta y en los números.':'Engineering that works<br>on the floor and in the numbers.',
+
+
+'Quién soy':'Who I am',
+'Mi enfoque':'My approach',
+'Estudio Ingeniería Mecatrónica en el Tecnológico de Monterrey y concluí el minor en Autonomía de Vehículos Aéreos no Tripulados, que incluyó una estancia internacional en Quanser (Markham, Canadá). He trabajado en tres proyectos con empresas socias formadoras del Tec, diseñando celdas robóticas, gemelos digitales y prototipos para maquinaria pesada.':'I study Mechatronics Engineering at Tecnológico de Monterrey and completed the minor in Autonomy of Unmanned Aerial Vehicles, which included an international stay at Quanser (Markham, Canada). I have worked on three projects with Tec industry partners, designing robotic cells, digital twins and prototypes for heavy machinery.',
+'Una celda no está lista cuando el robot se mueve en la simulación: está lista cuando además es segura para quien trabaja junto a ella y tiene sentido para el negocio. Por eso combino diseño CAD, normativa de seguridad, simulación y evaluación financiera.':'A cell isn\'t ready when the robot moves in the simulation: it\'s ready when it is also safe for the people working next to it and makes sense for the business. That\'s why I combine CAD design, safety standards, simulation and financial evaluation.',
+'Datos':'Details','Nombre':'Name','Ubicación':'Location','Carrera':'Degree','Ingeniería Mecatrónica':'Mechatronics Engineering','Promedio':'GPA','Graduación':'Graduation','Junio 2027 (esperada)':'June 2027 (expected)','Idiomas':'Languages','Español, inglés intermedio':'Spanish, intermediate English','Busco':'Looking for',
+'Prácticas profesionales desde enero 2027 · medio tiempo, 20–30 h/semana':'Professional internship from January 2027 · part-time, 20–30 h/week',
+'Trayectoria':'Experience','Proyectos y experiencia':'Projects and experience','Portafolio':'Portfolio','Proyectos destacados':'Selected projects',
+'Habilidades y herramientas':'Skills and tools','Mi stack técnico':'My technical stack','Hablemos':'Let\'s talk',
+'Busco prácticas profesionales desde enero 2027 en automatización, robótica o gestión de proyectos, de preferencia en el sector automotriz o de maquinaria pesada.':'I\'m looking for a professional internship starting January 2027 in automation, robotics or project management, ideally in the automotive or heavy machinery industry.',
+'Correo':'Email','Teléfono':'Phone','Currículum':'Résumé','Descargar CV (español)':'Download CV (Spanish)','Résumé':'Résumé','Download CV (English)':'Download CV (English)',
+'Ingeniería Mecatrónica · Tec de Monterrey':'Mechatronics Engineering · Tec de Monterrey','Monterrey, Nuevo León':'Monterrey, Nuevo León, Mexico'};
+const SEL='.nav a,h1,.hero p,.btns a.main,.soc small,.kick,.h2,.about h3,.about p,.pd h3,.pd dt,.pd dd,.loc h3,.loc p,.cl small,.cl span,footer span';
+const fixed=[...document.querySelectorAll(SEL)].filter(e=>EN[e.innerHTML.trim()]!==undefined);
+fixed.forEach(e=>e.dataset.es=e.innerHTML.trim());
+
+const T={
+es:{roles:['Ingeniero Mecatrónico','Automatización industrial','Robótica industrial','Sistemas de control'],
+ words:['Automatización','Robótica industrial','Sistemas de control','Drones autónomos','ABB RobotStudio','Tecnomatix','ISO 10218','SolidWorks'],
+ more:'Ver caso completo →',reto:'El reto',celda:'La celda',hice:'Lo que hice',close:'Cerrar',cv1:'Descargar CV ↓',cv2:'CV in English ↓',brand:'Portafolio',sw:'EN',swl:'Switch to English',title:'Jesús Zacarías · Portafolio',
+ intl:{d:'9 – 13 nov 2026',t:'Estancia internacional en Quanser',o:'Markham, Ontario, Canadá',s:'Como parte del minor, participé en el Mechatronics Design Challenge 2026 de Quanser con el Tec de Monterrey: un robot móvil seguidor de línea. Certificado de participación.',tags:['Experiencia internacional','Quanser','Seguidor de línea']},
+ edu:{d:'ago 2023 – jun 2027',t:'Ingeniería Mecatrónica',o:'Tecnológico de Monterrey',s:'Promedio 90/100 · Minor en Autonomía de Vehículos Aéreos no Tripulados (concluido)',tags:['Diseño de robots','Sistemas de control','Automatización industrial']}},
+en:{roles:['Mechatronics Engineer','Industrial automation','Industrial robotics','Control systems'],
+ words:['Automation','Industrial robotics','Control systems','Autonomous drones','ABB RobotStudio','Tecnomatix','ISO 10218','SolidWorks'],
+ more:'View full case →',reto:'The challenge',celda:'The cell',hice:'What I did',close:'Close',cv1:'Download CV ↓',cv2:'CV en español ↓',brand:'Portfolio',sw:'ES',swl:'Cambiar a español',title:'Jesús Zacarías · Portfolio',
+ intl:{d:'Nov 9 – 13, 2026',t:'International stay at Quanser',o:'Markham, Ontario, Canada',s:'As part of the minor, I took part in Quanser\'s 2026 Mechatronics Design Challenge with Tec de Monterrey: a line-following mobile robot. Certificate of participation.',tags:['International experience','Quanser','Line following']},
+ edu:{d:'Aug 2023 – Jun 2027',t:'Mechatronics Engineering',o:'Tecnológico de Monterrey',s:'GPA 90/100 · Minor in Autonomy of Unmanned Aerial Vehicles (completed)',tags:['Robot design','Control systems','Industrial automation']}}};
+
+const M={qbot:'<video src="img/qbot.mp4" poster="img/qbot.jpg" autoplay muted loop playsinline aria-label="Line-following robot"></video>',uav:'<video src="img/uav.mp4" poster="img/uav.jpg" autoplay muted loop playsinline aria-label="Drone flight"></video>',celda:'<video src="img/celda.mp4" poster="img/celda.jpg" autoplay muted loop playsinline aria-label="RobotStudio simulation"></video>',
+ lety:'<video src="img/lety-ps.mp4" poster="img/lety-ps.jpg" autoplay muted loop playsinline aria-label="Process Simulate simulation"></video>',
+ jd:'<img src="img/jd-ensamble.jpg" alt="Pallet fork assembly render" style="object-fit:contain;background:#fff">'};
+const chart=(a,b,c)=>`<div class="chart" style="border-radius:14px;margin-bottom:14px"><div><b><span>${a}</span><span>356 ${c}</span></b><div><i style="width:61.8%"></i></div></div><div class="up"><b><span>${b}</span><span>576 ${c}</span></b><div><i style="width:100%"></i></div></div><strong>+61.8%</strong></div>`;
+
+const P={es:[
+{id:'uav',n:'01',ch:'El sistema',short:'Academic Minor · Tec de Monterrey',t:'Sistema cooperativo de dos drones autónomos',org:'Academic Minor en Autonomía de Vehículos Aéreos no Tripulados · Tec de Monterrey',date:'ago – dic 2026',role:'Calibración de cámaras, planeación de vuelo y comunicación entre drones · equipo de 7 personas',
+ sum:'Dos Quanser QDrone 2 que inspeccionan una ruta, detectan tomas clandestinas simuladas con YOLO11n y las atienden en la misma misión.',
+ tags:['Quanser QDrone 2','Simulink / QUARC','OptiTrack','Python'],
+ reto:'Detectar y ubicar tomas clandestinas simuladas a lo largo de un ducto. Un dron inspector recorre la ruta y detecta las tomas con visión; un segundo dron debe ir a cada toma detectada mientras el primero sigue inspeccionando, en lugar de esperar a que termine.',
+ celda:'Dos Quanser QDrone 2 rastreados por un sistema OptiTrack de seis cámaras. MATLAB/Simulink con QUARC funciona como servidor central de la misión; un cliente en Python corre el detector YOLO11n, convierte cada detección en coordenadas globales con el modelo de cámara estenopeica y las envía al segundo dron a través de una cola FIFO, coordinada por cuatro señales de eventos.',
+ hice:['Me encargué de la calibración de las cámaras del sistema.','Planeé el vuelo: puntos de inspección, alturas y posiciones de espera de ambos drones.','Trabajé la comunicación entre los drones, Simulink y Python por TCP, con la que las detecciones del dron inspector se convierten en destinos del dron de respuesta.','Colaboré en el control de vuelo en Simulink/QUARC.'],
+ k:[['5 / 5','objetivos alcanzados por el dron de respuesta'],['0.056 m','error medio de localización'],['99.09%','precisión del detector YOLO11n'],['≈57 s','de operación simultánea de ambos drones']],
+ extra:'<h4>Resultados del vuelo</h4><ul><li>Los dos drones siguieron sus rutas con desviaciones medias de 0.042 m y 0.048 m.</li><li>El dron de respuesta atendió 3 de las 5 tomas mientras el dron inspector seguía recorriendo la ruta.</li><li>Misión completa en unos 171 s, con despegue y aterrizaje coordinados.</li></ul>',
+ gal:[['img/uav.mp4','Vuelo sincronizado: vista externa y cámara del dron inspector con la detección en vivo (video ×2).','wide','v'],['img/uav-estados.jpg','Máquina de estados de los dos drones y señales de coordinación.','wide'],['img/uav-arq.jpg','Arquitectura de comunicación entre Simulink/QUARC, Python y los drones.'],['img/uav-timeline.jpg','Línea de tiempo de la misión: ≈57 s de operación simultánea.'],['img/uav-tray1.jpg','Trayectoria real contra la deseada del dron inspector.'],['img/uav-tray2.jpg','Trayectoria del dron de respuesta hacia las 5 tomas detectadas.']]},
+{id:'qbot',n:'02',short:'Quanser · Markham, Canadá',t:'Robot móvil seguidor de línea',org:'Mechatronics Design Challenge 2026 · Estancia internacional en Quanser, Markham, Canadá',date:'9 – 13 nov 2026',role:'Programación del seguimiento de línea, simulación y modelado CAD · equipo de 2 personas',ch:'El robot',
+ sum:'Robot móvil con los trainers mecatrónicos de Quanser, programado en Python sobre una Raspberry Pi para recorrer la pista del reto.',
+ tags:['Python','Raspberry Pi · Ubuntu','Quanser Trainers','SolidWorks'],
+ reto:'Durante la estancia del minor en Quanser compitimos en el Mechatronics Design Challenge 2026 con el Tec de Monterrey. Cada equipo tenía que construir y programar un robot móvil capaz de seguir la línea de la pista y superar tres pruebas.',
+ celda:'Chasis de dos ruedas con motorreductores. El Mechatronic Actuators Trainer controla los motores y el Mechatronic Sensor Trainer lee los sensores; ambos se comunican con una Raspberry Pi con Ubuntu, donde corre el programa en Python desarrollado en Visual Studio Code.',
+ hice:['Programé en Python el algoritmo de seguimiento de línea.','Realicé simulaciones del robot antes de las pruebas en pista.','Modelé en SolidWorks el ensamble del robot y sus piezas.'],
+ k:[['4.º lugar','en el reto'],['5 / 9','puntos obtenidos'],['2 de 3','pruebas completadas'],['2','integrantes en el equipo']],
+ gal:[['img/qbot-pista.mp4','El robot recorriendo la pista del reto.','','v'],['img/qbot-track.jpg','Pista de la prueba, de START a FINISH.'],['img/qbot-cad.jpg','Ensamble del robot en SolidWorks.'],['img/qbot-cad2.jpg','Chasis con los trainers montados, en SolidWorks.'],['img/qbot-pieza.jpg','Pieza modelada en SolidWorks para el robot.'],['img/qbot-robot.jpg','El robot armado durante las pruebas.'],['img/qbot-trainers.jpg','Mechatronic Actuators Trainer y Raspberry Pi con el software de Quanser.'],['img/qbot-cert.jpg','Certificado de participación de Quanser.'],['img/qbot-equipo.jpg','Participantes del Tec de Monterrey en Quanser.','wide']]},
+{id:'celda',n:'03',t:'Celda automatizada de empaque',org:'Manchester Robotics · socio formador del Tec de Monterrey',date:'feb – may 2026',role:'Project Manager y diseñador de celda robótica · equipo de 3 personas',
+ sum:'Celda de 5 estaciones con robot ABB IRB 1200 y visión Keyence IV2 para empacar kits que se armaban a mano.',
+ tags:['ABB RobotStudio','SolidWorks','ISO 10218','Análisis financiero'],
+ reto:'El armado y empaque de kits de robots educativos se hacía completamente a mano. Diseñamos una celda de 5 estaciones —almacén, inspección, clasificación, sellado y paletizado— con un robot ABB IRB 1200 y visión artificial Keyence IV2.',
+ hice:['Coordiné al equipo como Project Manager: cronograma, reparto de tareas y seguimiento de entregables, cumpliendo en tiempo y forma.','Diseñé el layout de seguridad conforme a ISO 10218-1, ISO 13855, ISO 13857, ISO 14120 y ANSI/RIA R15.06: cercado perimetral, área restringida, distancias de seguridad y paros de emergencia.','Colaboré en la simulación en ABB RobotStudio que validó el tiempo de ciclo y la inspección de calidad automatizada.','Elaboré el análisis financiero: inversión de $114,473 USD y ahorro neto anual de $31,108 USD.'],
+ k:[['28.75 s','por kit en simulación (vs. 30 s manual)'],['15%','TIR del proyecto'],['3.7 años','recuperación de la inversión']],
+ gal:[['img/celda.mp4','Simulación de la celda en ABB RobotStudio','wide','v'],['img/layout.jpg','Layout de seguridad en SolidWorks: alcance del robot, área restringida y cercado de 2.48 m.','wide']]},
+{id:'lety',n:'04',t:'Celda colaborativa para desenvolver chocolate',org:'Pastelería Lety · socio formador del Tec de Monterrey',date:'feb – jun 2026',role:'Project Manager, diseñador de celda y responsable de gemelos digitales · equipo de 4 personas',
+ sum:'Cobot UFactory xArm 6 que corta, desenvuelve y coloca barras de chocolate, validado con gemelos digitales en Tecnomatix.',
+ tags:['Plant Simulation','Process Simulate','SolidWorks','Cobot xArm 6'],
+ reto:'Pastelería Lety, negocio familiar de Monterrey fundado en 1987, desenvolvía a mano las barras de chocolate para su pastel estilo Milky Way: dos operadores por turno de 12 horas, tiempos inconsistentes por fatiga y producto dañado. El objetivo era una celda con ciclo de 12 s o menos por pieza, 96% de éxito al desenvolver y entrega en 7 semanas.',
+ celda:'Banda de entrada con espaciador, cortador que corta los extremos de la envoltura en ángulo, sensores fotoeléctricos con pin de paro, cobot UFactory xArm 6 con gripper diseñado para la barra, cámara que detecta chocolates dañados, rampa para las envolturas y perímetro con cortinas de luz y guardas.',
+ hice:['Lideré al equipo de 4 personas y cumplimos el cronograma de 7 semanas.','Diseñé la celda en SolidWorks conforme a ISO 10218, ISO 13855, ISO 13857, ISO 14120 y ANSI/RIA R15.06.','Desarrollé los gemelos digitales: en Plant Simulation, el flujo de la línea, los cuellos de botella y la utilización de recursos; en Process Simulate, el alcance del robot, las trayectorias y la operación libre de colisiones.'],
+ k:[['+61.8%','piezas útiles en 30 min (356 → 576)'],['96%','tasa de calidad simulada'],['31.2%','TIR del proyecto a 5 años'],['2.3 años','recuperación de la inversión']],
+ extra:'<h4>Lo que mostró el gemelo digital</h4>'+chart('Proceso manual','Con la celda','piezas / 30 min')+'<ul><li>En el proceso manual, la entrada de material estaba bloqueada el 100% del tiempo y los operadores dedicaban más del 60% de su ciclo a traslados. Con la celda, ese bloqueo desaparece.</li><li>El brazo robótico de pick and place queda como el recurso más usado, con 72.3% de utilización.</li><li>El nuevo cuello de botella pasa a la estación de corte (52.2% de bloqueo), que es la siguiente mejora propuesta.</li></ul>',
+ gal:[['img/lety-ps.mp4','Simulación de la celda en Tecnomatix Process Simulate.','wide','v'],['img/lety-cad.jpg','Modelo CAD de la celda en SolidWorks.'],['img/lety-layout.jpg','Layout de la celda en SolidWorks: área de trabajo, alcance del robot, cortadora, visión y dispensadora.','wide'],['img/lety-manual.jpg','Plant Simulation: proceso manual actual, 356 chocolates en 30 min.'],['img/lety-celda-ps.jpg','Plant Simulation: celda propuesta, 576 chocolates útiles en 30 min.'],['img/lety-ps1.jpg','Process Simulate: operador cargando la dispensadora de la celda.'],['img/lety-ps2.jpg','Process Simulate: validación de la operación con el cobot.'],['img/lety-flujo.jpg','Flujo del proceso automatizado con inspección por visión.'],['img/lety-scada.jpg','Tablero SCADA del proyecto con KPIs en tiempo real.']]},
+{id:'jd',n:'05',t:'Pallet fork con desplazamiento lateral',org:'John Deere · socio formador del Tec de Monterrey',date:'feb – may 2025',role:'Investigador de materiales y diseñador de prototipos · equipo de 5 personas',
+ sum:'Accesorio con desplazamiento hidráulico para la cargadora 120R, con materiales seleccionados en Granta EduPack.',
+ tags:['SolidWorks','ANSYS Granta','Materiales','Hidráulica'],
+ reto:'Diseñar para la cargadora John Deere 120R un pallet fork con desplazamiento horizontal hidráulico, una función que no existía en su catálogo de accesorios.',
+ hice:['Codiseñé el prototipo en SolidWorks y validamos su movimiento con simulación.','Seleccioné los materiales de cada componente con ANSYS Granta EduPack según rigidez, resistencia a la fatiga y a la corrosión.'],
+ k:[['AISI 1010','marco principal'],['AISI 4340','brazos y marco móvil'],['120R','cargadora objetivo']],
+ gal:[['img/jd-ensamble.jpg','Ensamble final en SolidWorks.'],['img/jd-cilindro.jpg','Cilindro hidráulico del desplazamiento lateral.'],['img/jd-ashby.jpg','Diagrama de Ashby en Granta EduPack.','wide']]}],
+en:[
+{id:'uav',n:'01',ch:'The system',short:'Academic Minor · Tec de Monterrey',t:'Cooperative system of two autonomous drones',org:'Academic Minor in Autonomy of Unmanned Aerial Vehicles · Tec de Monterrey',date:'Aug – Dec 2026',role:'Camera calibration, flight planning and drone-to-drone communication · 7-person team',
+ sum:'Two Quanser QDrone 2 that inspect a route, detect simulated illegal pipeline taps with YOLO11n and attend them within the same mission.',
+ tags:['Quanser QDrone 2','Simulink / QUARC','OptiTrack','Python'],
+ reto:'Detect and locate simulated illegal taps along a pipeline. An inspection drone flies the route and detects taps with vision; a second drone must visit each detected tap while the first one keeps inspecting, instead of waiting for it to finish.',
+ celda:'Two Quanser QDrone 2 tracked by a six-camera OptiTrack system. MATLAB/Simulink with QUARC acts as the central mission server; a Python client runs the YOLO11n detector, converts each detection into global coordinates with a pinhole camera model and sends them to the second drone through a FIFO queue, coordinated by four event signals.',
+ hice:['Handled the calibration of the system cameras.','Planned the flight: inspection points, altitudes and standby positions for both drones.','Worked on the TCP communication between the drones, Simulink and Python, which turns the inspector\'s detections into targets for the response drone.','Collaborated on flight control in Simulink/QUARC.'],
+ k:[['5 / 5','targets reached by the response drone'],['0.056 m','mean localization error'],['99.09%','YOLO11n detector precision'],['≈57 s','of simultaneous operation']],
+ extra:'<h4>Flight results</h4><ul><li>Both drones tracked their paths with mean deviations of 0.042 m and 0.048 m.</li><li>The response drone attended 3 of the 5 taps while the inspector was still flying its route.</li><li>Full mission in about 171 s, with coordinated take-off and landing.</li></ul>',
+ gal:[['img/uav.mp4','Synchronized flight: external view and the inspector camera with live detection (2× speed).','wide','v'],['img/uav-estados.jpg','State machine of both drones and coordination signals.','wide'],['img/uav-arq.jpg','Communication architecture between Simulink/QUARC, Python and the drones.'],['img/uav-timeline.jpg','Mission timeline: ≈57 s of simultaneous operation.'],['img/uav-tray1.jpg','Actual vs. desired trajectory of the inspection drone.'],['img/uav-tray2.jpg','Response drone trajectory to the 5 detected taps.']]},
+{id:'qbot',n:'02',short:'Quanser · Markham, Canada',t:'Line-following mobile robot',org:'2026 Mechatronics Design Challenge · International stay at Quanser, Markham, Canada',date:'Nov 9 – 13, 2026',role:'Line-following programming, simulation and CAD modeling · 2-person team',ch:'The robot',
+ sum:'A mobile robot built with Quanser\'s mechatronics trainers and programmed in Python on a Raspberry Pi to complete the challenge track.',
+ tags:['Python','Raspberry Pi · Ubuntu','Quanser Trainers','SolidWorks'],
+ reto:'During the minor\'s stay at Quanser we competed in the 2026 Mechatronics Design Challenge with Tec de Monterrey. Each team had to build and program a mobile robot able to follow the track line and pass three tests.',
+ celda:'A two-wheel chassis with gear motors. The Mechatronic Actuators Trainer drives the motors and the Mechatronic Sensor Trainer reads the sensors; both talk to a Raspberry Pi running Ubuntu, where the Python program developed in Visual Studio Code runs.',
+ hice:['Programmed the line-following algorithm in Python.','Ran simulations of the robot before the track tests.','Modeled the robot assembly and its parts in SolidWorks.'],
+ k:[['4th place','in the challenge'],['5 / 9','points scored'],['2 of 3','tests completed'],['2','team members']],
+ gal:[['img/qbot-pista.mp4','The robot running the challenge track.','','v'],['img/qbot-track.jpg','Test track, from START to FINISH.'],['img/qbot-cad.jpg','Robot assembly in SolidWorks.'],['img/qbot-cad2.jpg','Chassis with the trainers mounted, in SolidWorks.'],['img/qbot-pieza.jpg','Part modeled in SolidWorks for the robot.'],['img/qbot-robot.jpg','The assembled robot during testing.'],['img/qbot-trainers.jpg','Mechatronic Actuators Trainer and Raspberry Pi with Quanser software.'],['img/qbot-cert.jpg','Quanser certificate of participation.'],['img/qbot-equipo.jpg','Tec de Monterrey participants at Quanser.','wide']]},
+{id:'celda',n:'03',t:'Automated packaging cell',org:'Manchester Robotics · Tec de Monterrey industry partner',date:'Feb – May 2026',role:'Project Manager and robotic cell designer · 3-person team',
+ sum:'5-station cell with an ABB IRB 1200 robot and Keyence IV2 vision to package kits that were assembled by hand.',
+ tags:['ABB RobotStudio','SolidWorks','ISO 10218','Financial analysis'],
+ reto:'Assembling and packaging educational robot kits was done entirely by hand. We designed a 5-station cell —storage, inspection, sorting, sealing and palletizing— with an ABB IRB 1200 robot and Keyence IV2 machine vision.',
+ hice:['Led the team as Project Manager: schedule, task assignment and deliverable tracking, delivering on time.','Designed the safety layout per ISO 10218-1, ISO 13855, ISO 13857, ISO 14120 and ANSI/RIA R15.06: perimeter guarding, restricted area, safety distances and emergency stops.','Collaborated on the ABB RobotStudio simulation that validated the cycle time and automated quality inspection.','Built the financial analysis: $114,473 USD investment and $31,108 USD annual net savings.'],
+ k:[['28.75 s','per kit in simulation (vs. 30 s manual)'],['15%','project IRR'],['3.7 years','payback period']],
+ gal:[['img/celda.mp4','Cell simulation in ABB RobotStudio','wide','v'],['img/layout.jpg','Safety layout in SolidWorks: robot reach, restricted area and 2.48 m guarding.','wide']]},
+{id:'lety',n:'04',t:'Collaborative cell for unwrapping chocolate',org:'Pastelería Lety · Tec de Monterrey industry partner',date:'Feb – Jun 2026',role:'Project Manager, cell designer and digital twin lead · 4-person team',
+ sum:'UFactory xArm 6 cobot that cuts, unwraps and places chocolate bars, validated with digital twins in Tecnomatix.',
+ tags:['Plant Simulation','Process Simulate','SolidWorks','xArm 6 cobot'],
+ reto:'Pastelería Lety, a family bakery in Monterrey founded in 1987, unwrapped chocolate bars by hand for its Milky Way-style cake: two operators per 12-hour shift, inconsistent times due to fatigue and damaged product. The goal was a cell with a cycle of 12 s or less per piece, a 96% unwrapping success rate and delivery in 7 weeks.',
+ celda:'Infeed conveyor with spacer, a cutter that trims the wrapper ends at an angle, photoelectric sensors with a stop pin, a UFactory xArm 6 cobot with a gripper designed for the bar, a camera that detects damaged chocolates, a wrapper chute and a perimeter with light curtains and guards.',
+ hice:['Led the 4-person team and met the 7-week schedule.','Designed the cell in SolidWorks per ISO 10218, ISO 13855, ISO 13857, ISO 14120 and ANSI/RIA R15.06.','Developed the digital twins: line flow, bottlenecks and resource utilization in Plant Simulation; robot reach, trajectories and collision-free operation in Process Simulate.'],
+ k:[['+61.8%','good parts in 30 min (356 → 576)'],['96%','simulated quality rate'],['31.2%','5-year project IRR'],['2.3 years','payback period']],
+ extra:'<h4>What the digital twin showed</h4>'+chart('Manual process','With the cell','parts / 30 min')+'<ul><li>In the manual process, material input was blocked 100% of the time and operators spent over 60% of their cycle moving material. With the cell, that blockage disappears.</li><li>The pick-and-place robot becomes the most used resource, at 72.3% utilization.</li><li>The new bottleneck moves to the cutting station (52.2% blocked), which is the next proposed improvement.</li></ul>',
+ gal:[['img/lety-ps.mp4','Cell simulation in Tecnomatix Process Simulate.','wide','v'],['img/lety-cad.jpg','CAD model of the cell in SolidWorks.'],['img/lety-layout.jpg','Cell layout in SolidWorks: work area, robot reach, cutter, vision and dispenser.','wide'],['img/lety-manual.jpg','Plant Simulation: current manual process, 356 chocolates in 30 min.'],['img/lety-celda-ps.jpg','Plant Simulation: proposed cell, 576 good chocolates in 30 min.'],['img/lety-ps1.jpg','Process Simulate: operator loading the cell dispenser.'],['img/lety-ps2.jpg','Process Simulate: validating the cobot operation.'],['img/lety-flujo.jpg','Automated process flow with vision inspection.'],['img/lety-scada.jpg','Project SCADA dashboard with real-time KPIs.']]},
+{id:'jd',n:'05',t:'Side-shift pallet fork',org:'John Deere · Tec de Monterrey industry partner',date:'Feb – May 2025',role:'Materials researcher and prototype designer · 5-person team',
+ sum:'Hydraulic side-shift attachment for the 120R loader, with materials selected in Granta EduPack.',
+ tags:['SolidWorks','ANSYS Granta','Materials','Hydraulics'],
+ reto:'Design a hydraulic horizontal side-shift pallet fork for the John Deere 120R loader, a feature that did not exist in its attachment catalog.',
+ hice:['Co-designed the prototype in SolidWorks and validated its motion through simulation.','Selected the materials for each component in ANSYS Granta EduPack based on stiffness, fatigue and corrosion resistance.'],
+ k:[['AISI 1010','main frame'],['AISI 4340','forks and moving frame'],['120R','target loader']],
+ gal:[['img/jd-ensamble.jpg','Final assembly in SolidWorks.'],['img/jd-cilindro.jpg','Hydraulic cylinder for the side shift.'],['img/jd-ashby.jpg','Ashby chart in Granta EduPack.','wide']]}]};
+
+const S={es:[
+['Diseño y CAD','Modelado, ensambles y layouts de celdas.',[['SW','SolidWorks'],['F3','Fusion 360'],['LY','Layouts de celdas'],['DT','Dibujo técnico']]],
+['Simulación','Gemelos digitales y validación de trayectorias.',[['RS','ABB RobotStudio'],['PS','Plant Simulation'],['PR','Process Simulate'],['ML','MATLAB'],['RO','ROS']]],
+['Control y programación','Sistemas de control y lógica de automatización.',[['SC','Sistemas de control'],['SL','Simulink / QUARC'],['OT','OptiTrack'],['LD','PLC (Ladder)'],['PY','Python'],['C+','C++'],['AR','Arduino IDE'],['RP','Raspberry Pi']]],
+['Seguridad industrial','Normativa aplicada al diseño de celdas.',[['IS','ISO 10218'],['IS','ISO 13855'],['IS','ISO 13857'],['IS','ISO 14120'],['RI','ANSI/RIA R15.06']]],
+['Gestión','Planeación, seguimiento y evaluación.',[['PM','Gestión de proyectos'],['$','TIR y payback'],['GR','ANSYS Granta'],['NT','Notion'],['MS','Microsoft 365']]]],
+en:[
+['Design and CAD','Modeling, assemblies and cell layouts.',[['SW','SolidWorks'],['F3','Fusion 360'],['LY','Cell layouts'],['DT','Technical drawing']]],
+['Simulation','Digital twins and trajectory validation.',[['RS','ABB RobotStudio'],['PS','Plant Simulation'],['PR','Process Simulate'],['ML','MATLAB'],['RO','ROS']]],
+['Control and programming','Control systems and automation logic.',[['SC','Control systems'],['SL','Simulink / QUARC'],['OT','OptiTrack'],['LD','PLC (Ladder)'],['PY','Python'],['C+','C++'],['AR','Arduino IDE'],['RP','Raspberry Pi']]],
+['Industrial safety','Standards applied to cell design.',[['IS','ISO 10218'],['IS','ISO 13855'],['IS','ISO 13857'],['IS','ISO 14120'],['RI','ANSI/RIA R15.06']]],
+['Management','Planning, tracking and evaluation.',[['PM','Project management'],['$','IRR and payback'],['GR','ANSYS Granta'],['NT','Notion'],['MS','Microsoft 365']]]]};
+
+let L='es';try{if(localStorage.getItem('lang')==='en')L='en'}catch(e){}
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const tw=$('tw');let r=0,c=0,del=true,tmr=null;
+const tick=()=>{const w=T[L].roles[r%T[L].roles.length];c+=del?-1:1;if(c>w.length)c=w.length;tw.textContent=w.slice(0,Math.max(c,0));let d=del?40:85;if(!del&&c>=w.length){del=true;d=1800}else if(del&&c<=0){del=false;r=(r+1)%T[L].roles.length;d=300}tmr=setTimeout(tick,d)};
+
+const card=p=>`<button class="pc" data-id="${p.id}" aria-haspopup="dialog"><div class="pv">${M[p.id]}<span class="n">${p.n}</span></div><div class="pb"><span class="org">${p.short||p.org.split(' · ')[0]} · ${p.date}</span><h3>${p.t}</h3><p>${p.sum}</p><ul class="tags">${p.tags.map(t=>`<li>${t}</li>`).join('')}</ul><span class="more">${T[L].more}</span></div></button>`;
+const tli=e=>`<div class="ti"><time>${e.d}</time><div><h3>${e.t}</h3><div class="org">${e.o}</div><p>${e.s}</p><ul class="tags">${e.tags.map(t=>`<li>${t}</li>`).join('')}</ul></div></div>`;
+
+const render=()=>{
+ const t=T[L];
+ document.documentElement.lang=L;document.title=t.title;
+ fixed.forEach(e=>{e.innerHTML=L==='en'?EN[e.dataset.es]:e.dataset.es});
+ $('brand').innerHTML=t.brand+'<i>.</i>';
+ $('cv1').textContent=t.cv1;$('cv1').href=CV[L];
+ $('cv2').textContent=t.cv2;$('cv2').href=CV[L==='en'?'es':'en'];$('cv2').lang=L==='en'?'es':'en';
+ $('lang').textContent=t.sw;$('lang').setAttribute('aria-label',t.swl);
+ $('dx').setAttribute('aria-label',t.close);
+ const line=t.words.map(w=>`<span>${w}<b>✦</b></span>`).join('');$('mq').innerHTML=line+line;
+ $('pg').innerHTML=P[L].map(card).join('');
+ $('tl').innerHTML=[...P[L].map(p=>({d:p.date,t:p.t,o:p.org,s:p.role,tags:p.tags})),t.edu].map(tli).join('');
+ $('sk').innerHTML=S[L].map(([a,d,l])=>`<div class="sr"><div><h3>${a}</h3><p>${d}</p></div><div class="tiles">${l.map(([x,y])=>`<div class="tile"><em>${x}</em>${y}</div>`).join('')}</div></div>`).join('');
+ if(still)tw.textContent=t.roles[0];else{clearTimeout(tmr);r=0;c=t.roles[0].length;del=true;tw.textContent=t.roles[0];tmr=setTimeout(tick,2200)}
+ if(dlg.open&&cur)fill(cur);
+};
+
+const dlg=$('dlg');let cur=null;
+const fill=id=>{const p=P[L].find(x=>x.id===id);if(!p)return;const t=T[L];cur=id;
+ $('dorg').textContent=p.org+' · '+p.date;
+ $('dbody').innerHTML=`<h2 id="dt">${p.t}</h2><div class="role">${p.role}</div><div class="k">${p.k.map(([a,b])=>`<div><strong>${a}</strong><small>${b}</small></div>`).join('')}</div><h4>${t.reto}</h4><p>${p.reto}</p>${p.celda?`<h4>${p.ch||t.celda}</h4><p>${p.celda}</p>`:''}<h4>${t.hice}</h4><ul>${p.hice.map(h=>`<li>${h}</li>`).join('')}</ul>${p.extra||''}${p.gal.length?`<div class="gal">${p.gal.map(([s,c,w,v])=>`<figure class="${w||''}"><div class="m">${v?`<video src="${s}" autoplay muted loop playsinline controls></video>`:`<img src="${s}" alt="${c}" loading="lazy">`}</div><figcaption>${c}</figcaption></figure>`).join('')}</div>`:''}`;};
+const open=id=>{if(!P[L].some(x=>x.id===id))return;fill(id);
+ if(dlg.showModal)dlg.showModal();else dlg.setAttribute('open','');
+ try{history.replaceState(null,'','#'+id)}catch(e){}};
+const close=()=>{dlg.close?dlg.close():dlg.removeAttribute('open');try{history.replaceState(null,'','#proyectos')}catch(e){}};
+$('pg').addEventListener('click',e=>{const b=e.target.closest('.pc');if(b)open(b.dataset.id)});
+$('dx').addEventListener('click',close);
+dlg.addEventListener('click',e=>{if(e.target===dlg)close()});
+dlg.addEventListener('close',()=>{$('dbody').innerHTML='';cur=null});
+$('lang').addEventListener('click',()=>{L=L==='es'?'en':'es';try{localStorage.setItem('lang',L)}catch(e){}render()});
+
+render();
+const h=location.hash.slice(1);if(P.es.some(p=>p.id===h))open(h);
+
+const links=[...document.querySelectorAll('.nav a')];
+const spy=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting)links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+en.target.id))}),{rootMargin:'-45% 0px -50% 0px'});
+['inicio','sobre','trayectoria','proyectos','habilidades','contacto'].forEach(i=>{const el=$(i);if(el)spy.observe(el)});
+}
+</script>
+</body>
+</html>
